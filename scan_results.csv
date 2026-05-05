@@ -1,0 +1,30 @@
+Symbol,Score,Price,Filter_Status
+NICL,59,480.1,Passed
+NABBC,55,1094.0,Passed
+CHCL,51,471.9,Score 51 < 55
+NIMB,51,196.0,Score 51 < 55
+SBI,51,396.0,Score 51 < 55
+UAIL,51,435.0,Score 51 < 55
+BPCL,46,664.8,Score 46 < 55
+NICA,44,359.4,Score 44 < 55
+BBC,43,4750.0,Score 43 < 55
+HBL,43,200.1,Score 43 < 55
+MBL,43,242.0,Score 43 < 55
+OHL,43,681.1,Score 43 < 55
+SCB,42,641.0,Score 42 < 55
+CBBL,41,902.0,Score 41 < 55
+NUBL,39,675.0,Score 39 < 55
+DDBL,38,826.0,Score 38 < 55
+KBL,37,214.0,Score 37 < 55
+TRH,36,747.0,Score 36 < 55
+HEI,26,519.0,Score 26 < 55
+NABIL,24,521.0,Score 24 < 55
+SHL,24,492.1,Score 24 < 55
+SANIMA,21,348.5,Score 21 < 55
+EBL,19,695.0,Score 19 < 55
+NHPC,19,283.0,Score 19 < 55
+RBCL,19,14997.0,Score 19 < 55
+SBL,17,386.7,Score 17 < 55
+STC,17,5700.0,Score 17 < 55
+LSL,13,213.7,Score 13 < 55
+NLICL,13,582.4,Score 13 < 55
